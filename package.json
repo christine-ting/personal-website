@@ -4,8 +4,8 @@
   "description": "Christine's personal website",
   "main": "index.js",
   "scripts": {
-    "build": "webpack -d -w",
-    "start": "nodemon ./server/index.js",
+    "build": "node init && webpack -d -w",
+    "start": "node init && nodemon ./server/index.js",
     "seed": "node ./database/seed.js"
   },
   "repository": {
